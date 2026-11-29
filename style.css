@@ -1,0 +1,732 @@
+
+/* ===================================
+      Navigation Bar
+=================================== */
+
+#mainNavbar {
+    background-color: #123B5D !important;
+    padding: 10px 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+#mainNavbar .nav-link {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+#mainNavbar .nav-link:hover {
+    color: #007bff;
+}
+
+#mainNavbar .nav-link.active {
+    color: #007bff;
+    font-weight: bold;
+}
+
+@media (max-width: 991px) {
+
+    #mainNavbar {
+        padding: 10px 15px;
+    }
+
+    #mainNavbar .navbar-nav {
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    #mainNavbar .nav-link {
+        margin-left: 0;
+        padding: 10px;
+    }
+
+}
+
+
+/* ===================================
+      Home Carousel Section
+=================================== */
+
+#carouselExampleCaptions {
+    width: 100%;
+    overflow: hidden;
+}
+
+#carouselExampleCaptions .carousel-item img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+
+#carouselExampleCaptions .carousel-caption {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 20px;
+    border-radius: 10px;
+    bottom: 40px;
+}
+
+#carouselExampleCaptions .carousel-caption h5 {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    text-transform: capitalize;
+    margin-bottom: 15px;
+}
+
+#carouselExampleCaptions .carousel-caption p {
+    font-size: 15px;
+    color: white;
+    line-height: 1.6;
+}
+
+#carouselExampleCaptions .carousel-indicators button {
+    width: 35px;
+    height: 5px;
+    border-radius: 5px;
+    margin: 0 5px;
+}
+
+#carouselExampleCaptions .carousel-control-prev,
+#carouselExampleCaptions .carousel-control-next {
+    width: 8%;
+}
+
+@media (max-width: 768px) {
+
+    #carouselExampleCaptions .carousel-item img {
+        height: 350px;
+    }
+
+    #carouselExampleCaptions .carousel-caption {
+        bottom: 15px;
+        padding: 10px;
+    }
+
+    #carouselExampleCaptions .carousel-caption h5 {
+        font-size: 18px;
+    }
+
+    #carouselExampleCaptions .carousel-caption p {
+        font-size: 11px;
+    }
+
+}
+
+
+/* ===================================
+      About Us Section
+=================================== */
+
+.about-section {
+    padding: 90px 0;
+    background:  #e4efff;
+;
+}
+
+.about-img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 40px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50% 20% 50% 20%;
+}
+
+.about-content {
+    padding: 20px 30px;
+}
+
+.about-content h6 {
+    color: #0d6efd;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.about-content h2 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #222;
+}
+
+.about-content p {
+    color: #6c757d;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.about-feature {
+    margin-top: 25px;
+}
+
+
+/* ===================================
+      Services Section
+=================================== */
+
+#services {
+    padding: 40px 0;
+    background-color: #a3beeb;
+}
+
+#services h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #4f1db4;
+    margin-bottom: 35px;
+}
+
+#services .card {
+    height: 100%;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    transition: 0.3s ease;
+}
+
+#services .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+#services .card-img-top {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+#services .card-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+#services .card-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #4f1db4;
+    margin-bottom: 12px;
+}
+
+#services .card-text {
+    font-size: 14px;
+    color: #555555;
+    line-height: 1.6;
+    min-height: 75px;
+}
+
+.card .btn {
+    background-color: #123B5D;
+    border: none;
+    color: #ffffff;
+    padding: 9px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    align-self: flex-start;
+    margin-top: auto;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.card .btn:hover {
+    background-color: #1c628f;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+
+    #services h2 {
+        font-size: 26px;
+    }
+
+    #services .card-img-top {
+        height: 220px;
+    }
+
+}
+
+
+/* ===================================
+      News Section
+=================================== */
+
+.news-section {
+    padding: 60px 0;
+    background-color: #e4efff;
+}
+
+.news-section h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #4f1db4;
+    margin-bottom: 12px;
+}
+
+.news-subtitle {
+    color: #52616B;
+    font-size: 16px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Owl Carousel Stage Alignment */
+
+#newsCarousel .owl-stage-outer {
+    padding: 12px 0 24px;
+}
+
+#newsCarousel .owl-stage {
+    display: flex;
+}
+
+#newsCarousel .owl-item {
+    display: flex;
+}
+
+#newsCarousel .item {
+    display: flex;
+    width: 100%;
+}
+
+/* News Card */
+
+.news-card {
+    background-color: #ffffff;
+    border: 1px solid #5fb5f3;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(18, 59, 93, 0.16);
+}
+
+.news-card-img {
+    position: relative;
+    overflow: hidden;
+    height: 220px;
+}
+
+.news-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.news-card:hover img {
+    transform: scale(1.06);
+}
+
+.news-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background-color: #123B5D;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 20px;
+    letter-spacing: 0.4px;
+}
+
+.news-content {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.news-date {
+    font-size: 13px;
+    font-weight: 600;
+    color: #20A58A;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.news-content h5 {
+    color: #123B5D;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.news-card:hover .news-content h5 {
+    color: #4f1db4;
+}
+
+.news-content p {
+    color: #52616B;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+    flex-grow: 1;
+}
+
+.news-content .btn {
+    background-color: #123B5D;
+    border: none;
+    color: #ffffff;
+    padding: 9px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    align-self: flex-start;
+    margin-top: auto;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.news-content .btn:hover {
+    background-color: #1c628f;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* News Details Modal */
+
+#newsModal .modal-title {
+    color: #123B5D;
+    font-weight: 700;
+}
+
+.news-modal-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+#newsModal .modal-body p {
+    color: #52616B;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* Owl Carousel Navigation */
+
+#newsCarousel .owl-nav {
+    text-align: center;
+    margin-top: 10px;
+}
+
+#newsCarousel .owl-nav button {
+    background-color: #123B5D !important;
+    color: #ffffff !important;
+    font-size: 24px !important;
+    width: 42px;
+    height: 42px;
+    border-radius: 50% !important;
+    padding: 0 !important;
+    margin: 0 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    transition: background-color 0.3s ease;
+}
+
+#newsCarousel .owl-nav button:hover {
+    background-color: #1c628f !important;
+}
+
+/* Owl Carousel Dots */
+
+#newsCarousel .owl-dots {
+    text-align: center;
+    margin-top: 15px;
+}
+
+#newsCarousel .owl-dot span {
+    width: 10px;
+    height: 10px;
+    background-color: #b5c4d1 !important;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#newsCarousel .owl-dot.active span {
+    background-color: #123B5D !important;
+    transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+
+    .news-section {
+        padding: 40px 0;
+    }
+
+    .news-section h2 {
+        font-size: 26px;
+    }
+
+    .news-card-img,
+    .news-card img {
+        height: 200px;
+    }
+
+    .news-modal-img {
+        height: 220px;
+    }
+
+}
+
+
+/* ===================================
+     Gallery Section
+=================================== */
+
+#gallery {
+    padding: 40px 0;
+    background-color: #a3beeb;
+    width: 100%;
+}
+
+#gallery .container {
+    max-width: 1650px;   /* oyage dan thiyena width ekata galapenna */
+    margin: 0 auto;
+    background-color: transparent;
+}
+#gallery h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #4b18b2;
+    margin-bottom: 35px;
+}
+
+#gallery .card {
+    height: 220px;
+    overflow: hidden;
+    border: none;
+}
+
+#gallery .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+#gallery .card img:hover {
+    transform: scale(1.08);
+}
+
+.lg-outer .lg-prev,
+.lg-outer .lg-next {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    color: #ffffff !important;
+}
+
+.lg-outer .lg-prev:hover,
+.lg-outer .lg-next:hover {
+    color: #20A58A !important;
+}
+
+
+/* ===================================
+     Testimonials Section
+=================================== */
+
+.testimonial-section {
+    background-color: #e4efff;
+    padding: 50px 0;
+}
+
+.testimonial-section h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #4f1db4;
+    margin-bottom: 35px;
+}
+
+.testimonial-card {
+    background-color: #FFFFFF;
+    border: 1px solid #dbe2ed;
+    border-radius: 12px;
+}
+
+.testimonial-card .card-title {
+    color: #123B5D;
+    font-weight: bold;
+}
+
+.testimonial-card small {
+    color: #20A58A;
+}
+
+.testimonial-card .card-text {
+    color: #52616B;
+    line-height: 1.7;
+}
+
+.testimonial-card .stars {
+    color: #F4B942;
+    font-size: 24px;
+    letter-spacing: 3px;
+}
+
+.testimonial-img-wrapper {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 15px;
+    border: 4px solid #4f1db4;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.testimonial-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.testimonial-section .carousel-control-prev-icon,
+.testimonial-section .carousel-control-next-icon {
+    filter: invert(19%) sepia(30%) saturate(1200%)
+            hue-rotate(165deg) brightness(85%);
+}
+
+@media (max-width: 768px) {
+
+    .testimonial-section {
+        padding: 40px 15px;
+    }
+
+    .testimonial-section h2 {
+        font-size: 26px;
+    }
+
+}
+
+
+/* ===================================
+     Footer Section
+=================================== */
+
+.footer-section {
+    background-color: #123B5D;
+    color: rgb(0, 0, 0);
+    padding: 50px 0 20px;
+    margin-top: 50px;
+}
+
+.footer-section .logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #F4B942;
+    margin-bottom: 20px;
+}
+
+.footer-section h5 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #FFFFFF;
+}
+
+.footer-section p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #DCE8F0;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #20A58A;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #2505f7;
+    padding-left: 8px;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: rgb(7, 65, 255);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: #ffc107;
+}
+
+.footer-section hr {
+    border-color: #000000;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.copyright p {
+    margin-bottom: 0;
+    font-size: 14px;
+    color: #bbbbbb;
+}
+
+@media (max-width: 768px) {
+
+    .footer-section {
+        text-align: center;
+        padding: 35px 15px 15px;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .footer-links a:hover {
+        padding-left: 0;
+    }
+
+}
